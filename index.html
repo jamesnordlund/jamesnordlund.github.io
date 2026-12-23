@@ -1,222 +1,471 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>nordlund.ai</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>James Nordlund</title>
+    <meta name="description" content="James Nordlund leads applied science and machine learning engineering for Amazon’s Worldwide Sustainability Science and Innovation organization.">
+    <!-- If the domain changes, update these URLs and the Person data together. -->
+    <link rel="canonical" href="https://nordlund.ai/">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="James Nordlund">
+    <meta property="og:title" content="James Nordlund">
+    <meta property="og:description" content="James Nordlund leads applied science and machine learning engineering for Amazon’s Worldwide Sustainability Science and Innovation organization.">
+    <meta property="og:url" content="https://nordlund.ai/">
+    <meta name="theme-color" content="#d7d0c4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#171b19" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23784128'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='43' fill='%23fbf9f5'%3EN%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "James Nordlund",
+        "url": "https://nordlund.ai/",
+        "description": "James Nordlund leads applied science and machine learning engineering for Amazon’s Worldwide Sustainability Science and Innovation organization.",
+        "jobTitle": "Head of Applied Science and MLE",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "Amazon"
+        },
+        "knowsAbout": [
+            "Artificial intelligence",
+            "Applied machine learning",
+            "Financial economics",
+            "Causal inference",
+            "Experimentation",
+            "Technology strategy"
+        ]
+    }
+    </script>
 </head>
 <body>
-    <div class="terminal">
-        <div class="terminal-header">
-            <div class="terminal-controls">
-                <span class="control close"></span>
-                <span class="control minimize"></span>
-                <span class="control maximize"></span>
+    <a class="skip-link" href="#main">Skip to content</a>
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="causers-spot" viewBox="0 0 520 440">
+    <defs>
+      <filter id="paper-grain-causers" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" seed="17" result="noise"/><feColorMatrix in="noise" type="matrix" values="0 0 0 0 .18  0 0 0 0 .13  0 0 0 0 .09  0 0 0 .13 0" result="grain"/><feBlend in="SourceGraphic" in2="grain" mode="multiply"/></filter>
+      <filter id="soft-wedge" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="9"/></filter>
+      <pattern id="engraving" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(21)"><path d="M0 2H10M0 7H10" fill="none" stroke="#8e3e25" stroke-width=".7" opacity=".42"/></pattern>
+      <clipPath id="wedge-clip"><path d="M281 170 C312 135 341 145 370 103 C400 61 434 81 479 47 L479 307 C449 285 420 255 386 233 C350 205 318 185 281 170 Z"/></clipPath>
+      <linearGradient id="wedge-fill" x1="281" y1="170" x2="479" y2="205" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d46a3d" stop-opacity=".08"/><stop offset=".48" stop-color="#c45a34" stop-opacity=".28"/><stop offset="1" stop-color="#9f4328" stop-opacity=".48"/></linearGradient>
+      <linearGradient id="observed-ink" x1="281" y1="170" x2="479" y2="47" gradientUnits="userSpaceOnUse"><stop stop-color="#26322f"/><stop offset="1" stop-color="#101715"/></linearGradient>
+    </defs>
+    <g opacity=".48" fill="none" stroke="#9b8f80" stroke-width=".7"><path d="M44 92C127 65 205 65 278 84"/><path d="M44 343C136 366 213 360 279 339"/></g>
+    <path d="M281 170 C312 135 341 145 370 103 C400 61 434 81 479 47 L479 307 C449 285 420 255 386 233 C350 205 318 185 281 170 Z" fill="#b94f2d" opacity=".13" filter="url(#soft-wedge)"/>
+    <path d="M281 170 C312 135 341 145 370 103 C400 61 434 81 479 47 L479 307 C449 285 420 255 386 233 C350 205 318 185 281 170 Z" fill="url(#wedge-fill)" stroke="#b64e2d" stroke-width=".8" opacity=".98"/>
+    <g clip-path="url(#wedge-clip)"><rect x="268" y="34" width="226" height="292" fill="url(#engraving)" opacity=".66"/><path d="M288 189L469 66M296 214L476 94M307 241L481 125M323 269L484 161M348 294L487 199" fill="none" stroke="#6d2d1d" stroke-width=".65" opacity=".26"/></g>
+    <g filter="url(#paper-grain-causers)"><path d="M42 282 C82 250 105 276 143 239 C169 211 202 233 232 195 C251 171 267 185 281 170" fill="none" stroke="#17201e" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M281 170 C312 135 341 145 370 103 C400 61 434 81 479 47" fill="none" stroke="url(#observed-ink)" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M281 170 C318 185 350 205 386 233 C420 255 449 285 479 307" fill="none" stroke="#a9472b" stroke-width="4.1" stroke-dasharray="10 10" stroke-linecap="round"/></g>
+    <path d="M281 47V352" fill="none" stroke="#bd542f" stroke-width="1.7" opacity=".9"/><path d="M272 47H290M272 352H290" fill="none" stroke="#bd542f" stroke-width="1.7"/><circle cx="281" cy="170" r="8.5" fill="#f3ead9" stroke="#17201e" stroke-width="3.5"/><circle cx="281" cy="170" r="3" fill="#bd542f"/><circle cx="479" cy="47" r="6" fill="#17201e"/><circle cx="479" cy="307" r="5.5" fill="#f3ead9" stroke="#a9472b" stroke-width="3"/>
+    <g opacity=".5" fill="none" stroke="#7c7165" stroke-width=".6"><path d="M42 304C90 281 124 298 166 273"/><path d="M42 315C93 294 129 309 173 284"/><path d="M294 332C347 347 402 345 477 325"/></g>
+  </symbol>
+  <symbol id="deliberate-spot" viewBox="0 0 520 440">
+    <defs>
+      <filter id="sheet-shadow" x="-20%" y="-20%" width="150%" height="160%"><feDropShadow dx="8" dy="11" stdDeviation="8" flood-color="#37271d" flood-opacity=".2"/></filter>
+      <filter id="sheet-grain" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="31" result="noise"/><feColorMatrix in="noise" type="matrix" values="0 0 0 0 .13  0 0 0 0 .10  0 0 0 0 .07  0 0 0 .12 0" result="grain"/><feBlend in="SourceGraphic" in2="grain" mode="multiply"/></filter>
+      <filter id="cutout-shadow" x="-30%" y="-30%" width="170%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+      <path id="registered-check" d="M166 193 L218 238 L334 108 L367 138 L220 291 L136 218 Z"/>
+      <clipPath id="bottom-sheet-clip"><path d="M111 144 L400 99 L453 319 L163 369 Z"/></clipPath><clipPath id="middle-sheet-clip"><path d="M82 113 L372 68 L425 288 L135 338 Z"/></clipPath><clipPath id="top-sheet-clip"><path d="M53 81 L343 36 L396 256 L106 306 Z"/></clipPath>
+      <mask id="bottom-sheet-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="520" height="440"><rect width="520" height="440" fill="black"/><path d="M111 144 L400 99 L453 319 L163 369 Z" fill="white"/><use href="#registered-check" fill="black"/></mask>
+      <mask id="middle-sheet-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="520" height="440"><rect width="520" height="440" fill="black"/><path d="M82 113 L372 68 L425 288 L135 338 Z" fill="white"/><use href="#registered-check" fill="black"/></mask>
+      <mask id="top-sheet-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="520" height="440"><rect width="520" height="440" fill="black"/><path d="M53 81 L343 36 L396 256 L106 306 Z" fill="white"/><use href="#registered-check" fill="black"/></mask>
+      <pattern id="verification-grid" width="30" height="27" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)"><circle cx="7" cy="13" r="2.3" fill="none" stroke="#17201e" stroke-width="1" opacity=".55"/><path d="M13 13H27" stroke="#17201e" stroke-width="1" opacity=".43"/></pattern>
+      <pattern id="code-bars" width="74" height="31" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)"><path d="M2 8H48M12 17H68M2 26H39" fill="none" stroke="#923d26" stroke-width="2.1" opacity=".45"/></pattern>
+      <pattern id="spec-rules" width="80" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)"><path d="M0 6H80M0 18H58" fill="none" stroke="#17201e" stroke-width=".75" opacity=".34"/></pattern>
+    </defs>
+    <use href="#registered-check" transform="translate(8 12)" fill="#4c3122" opacity=".23" filter="url(#cutout-shadow)"/>
+    <g mask="url(#bottom-sheet-mask)" filter="url(#sheet-shadow)"><path d="M111 144 L400 99 L453 319 L163 369 Z" fill="#26302d" fill-opacity=".24" stroke="#17201e" stroke-width="2.2"/><rect x="96" y="85" width="382" height="304" fill="url(#verification-grid)" clip-path="url(#bottom-sheet-clip)"/><path d="M118 153L400 109M161 360L442 311" fill="none" stroke="#f7ecdb" stroke-width="1.1" opacity=".62"/></g>
+    <g mask="url(#middle-sheet-mask)" filter="url(#sheet-shadow)"><path d="M82 113 L372 68 L425 288 L135 338 Z" fill="#bd542f" fill-opacity=".27" stroke="#9d4329" stroke-width="2.3"/><rect x="69" y="53" width="376" height="308" fill="url(#code-bars)" clip-path="url(#middle-sheet-clip)"/><path d="M89 122L372 78M133 329L414 280" fill="none" stroke="#fff5e6" stroke-width="1" opacity=".7"/></g>
+    <g mask="url(#top-sheet-mask)" filter="url(#sheet-shadow)"><path d="M53 81 L343 36 L396 256 L106 306 Z" fill="#f7efdf" fill-opacity=".86" stroke="#17201e" stroke-width="2.4"/><rect x="42" y="20" width="380" height="306" fill="url(#spec-rules)" clip-path="url(#top-sheet-clip)" opacity=".9"/><path d="M88 76L126 293" fill="none" stroke="#bd542f" stroke-width="1.4" opacity=".72" clip-path="url(#top-sheet-clip)"/><path d="M60 89L343 45M104 297L385 248" fill="none" stroke="#fffaf0" stroke-width="1.15" opacity=".9"/></g>
+    <use href="#registered-check" fill="#f3ead9" stroke="#5e3a29" stroke-width="12" stroke-linejoin="round" opacity=".28"/><use href="#registered-check" fill="#f3ead9" stroke="#bd542f" stroke-width="2.2" stroke-linejoin="round" filter="url(#sheet-grain)"/>
+    <g fill="none" stroke="#17201e" stroke-width=".7" opacity=".32"><path d="M72 355L185 395L450 347"/><path d="M61 367L183 410L460 360"/></g>
+  </symbol>
+</svg>
+    <div class="sheet">
+        <header class="masthead">
+            <div class="identity">
+                <div>
+                    <h1>James Nordlund</h1>
+                    <p>Applied science · machine learning engineering · decision science</p>
+                </div>
+                <nav id="contact" tabindex="-1" aria-label="Contact">
+                    <a href="https://linkedin.com/in/jamesnordlund" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/jamesnordlund" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </nav>
             </div>
-            <div class="terminal-title">curriculum-vitae.el</div>
-            <div class="header-right">
-                <span class="theme-toggle clickable" id="themeToggle" title="Toggle theme (press 't')">
-                    Theme: <span id="themeName">dark</span>
-                </span>
-            </div>
-        </div>
-        
-        <div class="terminal-body">
-            <div class="prompt-line">
-                <span class="prompt">$</span>
-                <span class="command">cat cv.txt</span>
-            </div>
-            
-            <div class="content">
-                <header class="cv-header">
-                    <h1 class="name">JAMES NORDLUND</h1>
-                    <div class="title">SENIOR LEADER, SCIENCE AND MLE</div>
-                    <div class="contact-info">
-                        <span class="contact-item">
-                            <script>
-                                const user = "james";
-                                const domain = "nordlund.ai";
-                                document.write(`<a href="mailto:${user}@${domain}">${user}@${domain}</a>`);
-                              </script>
-                              <noscript></noscript>
-                        </span>
-                        <span class="separator">|</span>
-                        <span class="contact-item"><a href="https://linkedin.com/in/jamesnordlund">linkedin.com/in/jamesnordlund</a></span>
-                        <span class="separator">|</span>
-                        <span class="contact-item"><a href="https://github.com/jamesnordlund">github.com/jamesnordlund</a></span>
-                    </div>
+            <nav class="sections" aria-label="Sections">
+                <a href="#profile">Profile</a>
+                <a href="#work">Projects</a>
+                <a href="#experience">Experience</a>
+            </nav>
+        </header>
+
+        <main id="main" tabindex="-1">
+            <section class="view" id="profile" tabindex="-1">
+                <header>
+                    <h2>Profile</h2>
                 </header>
-
-                <section class="cv-section">
-                    <h2 class="section-title">;; ABOUT</h2>
-                    <div class="section-content">
-                        <p>Senior leader with extensive experience leading applied science initiatives at scale. 
-                        Expert in building high-performing teams, driving data-driven decision making, and 
-                        delivering transformative AI/ML solutions that impact millions of users.</p>
+                <div class="profile-layout">
+                    <div class="profile-main">
+                        <p id="intro" tabindex="-1">I lead applied science and machine learning engineering for Amazon Sustainability.</p>
+                        <section>
+                            <h3 id="about" tabindex="-1">Background</h3>
+                            <article class="org">
+                                <div class="place">
+                                    <h4>Amazon</h4>
+                                    <span class="dates">2022–present</span>
+                                </div>
+                                <p>Before moving into Sustainability (Feb. 2026), I led causal and forecasting science for Worldwide Pricing and Promotions.</p>
+                            </article>
+                            <article class="org">
+                                <div class="place">
+                                    <h4>Louisiana State University</h4>
+                                    <span class="dates">2017–2022</span>
+                                </div>
+                                <p>Director of the FinTech Innovations Lab, where I advised doctoral research and taught financial data science.</p>
+                            </article>
+                            <article class="org">
+                                <div class="place">
+                                    <h4>Texas A&amp;M University</h4>
+                                    <span class="dates">2011–2017</span>
+                                </div>
+                                <p>Research scientist and technical lead for high-performance compute resources.</p>
+                            </article>
+                        </section>
                     </div>
-                </section>
+                    <aside class="profile-aside">
+                        <section class="education">
+                            <h3>Education</h3>
+                            <p>Ph.D. in Financial Economics<span>Texas A&amp;M University</span></p>
+                            <p>B.A. in Mathematics<span>Trinity University</span></p>
+                        </section>
+                        <section class="interests">
+                            <h3 id="focus" tabindex="-1">Areas of focus</h3>
+                            <ul>
+                                <li>Artificial Intelligence &amp; Applied Science</li>
+                                <li>Economics &amp; Decision Science</li>
+                                <li>Scientific Innovation</li>
+                                <li>Technology Strategy &amp; Governance</li>
+                            </ul>
+                        </section>
+                        <section class="expertise">
+                            <h3>Technical expertise</h3>
+                            <dl>
+                                <div>
+                                    <dt>Applied science</dt>
+                                    <dd>Causal inference, decision theory, econometrics, experimental design, forecasting, statistical modeling</dd>
+                                </div>
+                                <div>
+                                    <dt>Artificial intelligence</dt>
+                                    <dd>Agentic systems, AI safety, LLM evaluation, multi-agent orchestration, natural language processing, physical AI</dd>
+                                </div>
+                                <div>
+                                    <dt>Machine learning</dt>
+                                    <dd>MLOps, model governance, PyTorch, scikit-learn, Spark MLlib</dd>
+                                </div>
+                                <div>
+                                    <dt>Data &amp; computing</dt>
+                                    <dd>Amazon EMR, Apache Spark, Polars, Redshift</dd>
+                                </div>
+                                <div>
+                                    <dt>Infrastructure</dt>
+                                    <dd>AWS, Docker, Linux, SageMaker</dd>
+                                </div>
+                            </dl>
+                        </section>
+                    </aside>
+                </div>
+            </section>
 
-                <section class="cv-section">
-                    <h2 class="section-title">;; PUBLIC PROJECTS</h2>
-                    <div class="section-content">
-                        <!--<ul class="achievements-list">-->
-                        <ul class=""skills-grid">
-                            <div class="skill-category">
-                                <span class="skill-label"><a href="https://github.com/causers/causers">causers:</a></span>
-                                <span class="skill-values">Python library for econometrics on Polars dataframes; fast backend in Rust</span>
-                            </div>
-                            <div class="skill-category">
-                                <span class="skill-label"><a href="https://github.com/jamesnordlund/materials">materials:</a></span>
-                                <span class="skill-values">Claude Code plugin for materials science with Materials Project MCP and 15+ skills</span>
-                            </div>
-                            <div class="skill-category">
-                                <span class="skill-label"><a href="https://github.com/jamesnordlund/System2">System2:</a></span>
-                                <span class="skill-values">Claude Code plugin with 13 agents and 5 gates for spec-driven development</span>
-                            </div>
-                        </ul>
-                    </div>
-                </section>
+            <section class="view" id="work" tabindex="-1">
+                <div class="work-list">
+                    <article class="project">
+                        <div class="art-frame">
+                            <svg class="spot-art" viewBox="0 0 520 440" role="img" aria-label="A time series reaches a change point, then divides into a solid observed path and dashed counterfactual with an engraved wedge between them."><use href="#causers-spot"></use></svg>
+                        </div>
+                        <div class="project-copy">
+                            <h3><a href="https://github.com/causers/causers" target="_blank" rel="noopener noreferrer">causers <span aria-hidden="true">↗</span></a></h3>
+                            <p>A Python library for econometrics on Polars DataFrames, with a fast Rust backend.</p>
+                        </div>
+                    </article>
+                    <article class="project">
+                        <div class="art-frame">
+                            <svg class="spot-art" viewBox="0 0 520 440" role="img" aria-label="Three offset translucent sheets with precisely registered cutouts resolving into one large checkmark."><use href="#deliberate-spot"></use></svg>
+                        </div>
+                        <div class="project-copy">
+                            <h3><a href="https://deliberatecode.github.io/" target="_blank" rel="noopener noreferrer">DeliberateCode <span aria-hidden="true">↗</span></a></h3>
+                            <p>Frameworks for spec-driven, verification-first work with AI agents.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
 
-                <section class="cv-section">
-                    <h2 class="section-title">;; PROFESSIONAL EXPERIENCE</h2>
-                    <div class="section-content">
-
-                        <div class="experience-item">
-                            <div class="experience-header">
-                                <span class="job-title">Head of Applied Science and MLE (Worldwide Sustainability Science and Innovation)</span>
-                                <span class="company">Amazon</span>
-                                <span class="date">2026 - Present</span>
-                            </div>
-                            <ul class="experience-details">
+            <section class="view" id="experience" tabindex="-1">
+                <header>
+                    <h2>Professional experience</h2>
+                </header>
+                <div class="jobs">
+                    <article class="job">
+                        <div class="job-meta">
+                            <strong>Amazon</strong>
+                            <span class="dates">2026–present</span>
+                        </div>
+                        <div>
+                            <h3>Head of Applied Science and MLE</h3>
+                            <p class="team">Worldwide Sustainability Science and Innovation</p>
+                            <ul>
                                 <li>Lead an organization of applied scientists and machine learning engineers</li>
                                 <li>Developed physical AI systems for materials science</li>
                                 <li>Created agentic systems for third-party clients</li>
                             </ul>
                         </div>
-
-                        <div class="experience-item">
-                            <div class="experience-header">
-                                <span class="job-title">Head of Causal and Forecasting Science (Worldwide Pricing and Promotions)</span>
-                                <span class="company">Amazon</span>
-                                <span class="date">2024 - 2026</span>
-                            </div>
-                            <ul class="experience-details">
+                    </article>
+                    <article class="job">
+                        <div class="job-meta">
+                            <strong>Amazon</strong>
+                            <span class="dates">2024–2026</span>
+                        </div>
+                        <div>
+                            <h3>Head of Causal and Forecasting Science</h3>
+                            <p class="team">Worldwide Pricing and Promotions</p>
+                            <ul>
                                 <li>Set long-term business vision for cross-functional projects that span product, science, and engineering</li>
                                 <li>Architected and executed ML strategy for $10B+ sized businesses</li>
                                 <li>Mentored science leaders and established best practices</li>
                             </ul>
                         </div>
-
-                        <div class="experience-item">
-                            <div class="experience-header">
-                                <span class="job-title">Senior Economist, Technical Lead (Worldwide Pricing and Promotions)</span>
-                                <span class="company">Amazon</span>
-                                <span class="date">2022 - 2024</span>
-                            </div>
-                            <ul class="experience-details">
+                    </article>
+                    <article class="job">
+                        <div class="job-meta">
+                            <strong>Amazon</strong>
+                            <span class="dates">2022–2024</span>
+                        </div>
+                        <div>
+                            <h3>Senior Economist, Technical Lead</h3>
+                            <p class="team">Worldwide Pricing and Promotions</p>
+                            <ul>
                                 <li>Defined new distributional pricing theory for improved business logic under uncertainty, shifting the multi-year roadmap for 30+ scientists</li>
                                 <li>Designed SOTA algorithms for causal matching in high-dimensional spaces on big data</li>
                                 <li>Created causal forecasting models for heterogeneous intertemporal effects</li>
                             </ul>
                         </div>
-
-                        <div class="experience-item">
-                            <div class="experience-header">
-                                <span class="job-title">Director of FinTech Innovations Lab</span>
-                                <span class="company">LSU</span>
-                                <span class="date">2017 - 2022</span>
-                            </div>
-                            <ul class="experience-details">
+                    </article>
+                    <article class="job">
+                        <div class="job-meta">
+                            <strong>LSU</strong>
+                            <span class="dates">2017–2022</span>
+                        </div>
+                        <div>
+                            <h3>Director of FinTech Innovations Lab</h3>
+                            <ul>
                                 <li>Oversaw international recruiting of Ph.D. students and advised doctoral research projects</li>
                                 <li>Designed, built, and administered a local compute server for JupyterHub and RStudio</li>
                                 <li>Developed data-driven insights using topic modeling, spectral clustering, and NLP</li>
                             </ul>
                         </div>
-
-                        <div class="experience-item">
-                            <div class="experience-header">
-                                <span class="job-title">Research Scientist and Technical Lead</span>
-                                <span class="company">Texas A&M University</span>
-                                <span class="date">2011 - 2017</span>
-                            </div>
-                            <ul class="experience-details">
+                    </article>
+                    <article class="job">
+                        <div class="job-meta">
+                            <strong>Texas A&amp;M University</strong>
+                            <span class="dates">2011–2017</span>
+                        </div>
+                        <div>
+                            <h3>Research Scientist and Technical Lead</h3>
+                            <ul>
                                 <li>Owned the migration of existing research resources to a new HPC cluster</li>
-                                <li>Developed statistical/mathematical models in R, Python, Stata, SAS, and Matlab</li>
+                                <li>Developed statistical/ mathematical models in R, Python, Stata, SAS, and Matlab</li>
                             </ul>
                         </div>
-                    </div>
-                </section>
+                    </article>
+                </div>
+            </section>
+        </main>
 
-                <section class="cv-section">
-                    <h2 class="section-title">;; TECHNICAL EXPERTISE</h2>
-                    <div class="section-content">
-                        <div class="skills-grid">
-                            <div class="skill-category">
-                                <span class="skill-label">Languages:</span>
-                                <span class="skill-values">Python, SAS, Stata, SQL</span>
-                            </div>
-                            <div class="skill-category">
-                                <span class="skill-label">ML/AI:</span>
-                                <span class="skill-values">EMR, PyTorch, Sagemaker, Scikit-learn, Spark MLlib, XGBoost</span>
-                            </div>
-                            <div class="skill-category">
-                                <span class="skill-label">Infrastructure:</span>
-                                <span class="skill-values">AWS, EC2, Docker, GCP</span>
-                            </div>
-                            <div class="skill-category">
-                                <span class="skill-label">Data:</span>
-                                <span class="skill-values">Spark, Redshift</span>
-                            </div>
-                            <div class="skill-category">
-                                <span class="skill-label">Tools:</span>
-                                <span class="skill-values">CI/CD, Git, Jupyter, Linux</span>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="cv-section">
-                    <h2 class="section-title">;; EDUCATION</h2>
-                    <div class="section-content">
-                        <div class="education-item">
-                            <div class="education-header">
-                                <span class="degree">Ph.D. in Financial Economics</span>
-                                <span class="institution">Texas A&M University</span>
-                            </div>
-                        </div>
-                        <div class="education-item">
-                            <div class="education-header">
-                                <span class="degree">B.A. in Mathematics</span>
-                                <span class="institution">Trinity University</span>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <footer class="cv-footer">
-                    <div class="footer-line">
-                        <span class="prompt">$</span>
-                        <span class="cursor-blink">_</span>
-                    </div>
-                </footer>
-            </div>
-        </div>
-        
-        <!-- Emacs-style mode line -->
-        <div class="mode-line" id="modeLine">
-            <span class="mode-line-left">--:--</span>
-            <span class="mode-line-center">CV</span>
-            <span class="mode-line-right">
-                <span class="mode-line-separator">--</span>
-            </span>
-        </div>
+        <footer>© 2026 James Nordlund</footer>
     </div>
+    <script>
+    (() => {
+        const sheet = document.querySelector(".sheet");
+        const nav = document.querySelector("nav.sections");
+        const panels = [...document.querySelectorAll("main > .view")];
+        const list = document.createElement("div");
+        const targets = new Map();
+        const tabs = [];
+        let pending;
+        let routedURL;
+        let originalFocus;
 
-    <script src="script.js"></script>
+        function cancel() {
+            pending = null;
+        }
+
+        function fallback() {
+            sheet.removeAttribute("data-tabs");
+            cancel();
+            const index = tabs.indexOf(document.activeElement);
+            if (list.isConnected) list.replaceWith(nav);
+            for (const panel of panels) {
+                panel.removeAttribute("role");
+                panel.removeAttribute("aria-labelledby");
+                panel.tabIndex = -1;
+            }
+            const link = index >= 0 ? nav.children[index] : originalFocus;
+            if (link) link.focus({ preventScroll: true });
+        }
+
+        function guarded(action) {
+            return event => {
+                if (!sheet.hasAttribute("data-tabs")) return;
+                try {
+                    action(event);
+                } catch {
+                    fallback();
+                }
+            };
+        }
+
+        function select(view) {
+            cancel();
+            panels.forEach((panel, i) => {
+                const active = panel === view;
+                tabs[i].setAttribute("aria-selected", String(active));
+                tabs[i].tabIndex = panel.tabIndex = active ? 0 : -1;
+            });
+            return tabs[panels.indexOf(view)];
+        }
+
+        function activate(index) {
+            select(panels[index]).focus();
+        }
+
+        function showStart(target) {
+            target.focus({ preventScroll: true });
+            target.scrollIntoView({ behavior: "instant", block: "start", inline: "nearest" });
+        }
+
+        // Native history restoration can displace an already revealed target.
+        function afterRestore() {
+            const request = pending;
+            if (!request) return;
+            setTimeout(guarded(() => {
+                if (pending !== request || request.url !== location.href) return;
+                cancel();
+                const target = request.target;
+                if (!target.getClientRects().length) return;
+                const top = target.getBoundingClientRect().top;
+                if (document.activeElement !== target || top < 8 || top > innerHeight - 32) {
+                    showStart(target);
+                }
+            }), 0);
+        }
+
+        function route(initial = false) {
+            routedURL = location.href;
+            const target = targets.get(location.hash);
+            const current = panels.find(panel => panel.tabIndex === 0);
+            const view = target?.closest(".view") || (location.hash && current) || panels[0];
+            const focus = document.activeElement;
+            const rescue = nav.contains(focus) || panels.some(p => p !== view && p.contains(focus));
+            const tab = select(view);
+
+            if (initial) {
+                if (nav.contains(focus)) originalFocus = focus;
+                nav.replaceWith(list);
+                sheet.setAttribute("data-tabs", "");
+                for (const panel of panels) {
+                    const hidden = getComputedStyle(panel).display === "none";
+                    if (hidden !== (panel !== view)) throw new Error("Panel visibility mismatch");
+                }
+                if (!view.getClientRects().length) throw new Error("View not rendered");
+            }
+
+            if (target) {
+                pending = { url: routedURL, target };
+                showStart(target);
+                if (!initial) afterRestore();
+            } else if (rescue) {
+                tab.focus({ preventScroll: true });
+            }
+            originalFocus = null;
+        }
+
+        function navigate(event) {
+            if (event.type === "hashchange" && event.newURL !== location.href) return;
+            // A traversal can report the same URL via pageshow, popstate and hashchange.
+            if (location.href !== routedURL) route();
+        }
+
+        try {
+            const ids = ["profile", "work", "experience"];
+            if (!sheet || !nav || panels.length !== ids.length || nav.children.length !== ids.length ||
+                !document.querySelector('link[rel="stylesheet"][href="style.css"]')?.sheet ||
+                getComputedStyle(nav).display !== "grid" ||
+                getComputedStyle(sheet).getPropertyValue("--inactive-view").trim() !== "none") return;
+
+            for (const id of [...ids, "main", "contact", "intro", "about", "focus"]) {
+                const matches = document.querySelectorAll("#" + id);
+                if (matches.length !== 1 || matches[0].tabIndex !== -1) return;
+                targets.set("#" + id, matches[0]);
+            }
+
+            list.className = nav.className;
+            list.setAttribute("role", "tablist");
+            list.setAttribute("aria-label", "Sections");
+            for (const [i, id] of ids.entries()) {
+                const link = nav.children[i];
+                if (panels[i].id !== id || !link.matches("a") || link.getAttribute("href") !== "#" + id ||
+                    !link.textContent.trim() || document.getElementById("tab-" + id)) return;
+
+                const tab = document.createElement("button");
+                tab.type = "button";
+                tab.id = "tab-" + id;
+                tab.textContent = link.textContent;
+                tab.setAttribute("role", "tab");
+                tab.setAttribute("aria-controls", id);
+                tab.addEventListener("click", guarded(() => activate(i)));
+                tab.addEventListener("keydown", guarded(event => {
+                    const n = panels.length;
+                    let next;
+                    switch (event.key) {
+                        case "ArrowDown": case "ArrowRight": next = (i + 1) % n; break;
+                        case "ArrowUp": case "ArrowLeft": next = (i + n - 1) % n; break;
+                        case "Home": next = 0; break;
+                        case "End": next = n - 1; break;
+                        default: return;
+                    }
+                    event.preventDefault();
+                    activate(next);
+                }));
+                tabs.push(tab);
+                list.append(tab);
+            }
+
+            for (const type of ["pointerdown", "touchstart", "wheel", "keydown", "pagehide"]) {
+                window.addEventListener(type, cancel, { capture: true, passive: true });
+            }
+            window.addEventListener("pageshow", guarded(event => {
+                if (event.persisted) route();
+                else afterRestore();
+            }));
+            window.addEventListener("popstate", guarded(navigate));
+            window.addEventListener("hashchange", guarded(navigate));
+            document.addEventListener("click", guarded(event => {
+                const link = event.target.closest("a[href]");
+                if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey ||
+                    event.altKey || event.metaKey || event.shiftKey || link.target) return;
+                if (link.href === location.href && targets.has(location.hash)) route();
+            }));
+
+            panels.forEach((panel, i) => {
+                panel.setAttribute("role", "tabpanel");
+                panel.setAttribute("aria-labelledby", tabs[i].id);
+            });
+            route(true);
+        } catch {
+            if (sheet && nav) fallback();
+        }
+    })();
+    </script>
 </body>
 </html>
-
