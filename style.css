@@ -1,7 +1,7 @@
 :root {
     font-family: Arial, Helvetica, sans-serif;
     color-scheme: light;
-    --mono: "Courier New", Courier, monospace;
+    --mono: Arial, Helvetica, sans-serif;
     --orange: #c85a32;
     --ground: #d7d0c4;
     --sheet: #f1eadb;
@@ -15,6 +15,10 @@
     --rule: #bcb4a7;
     --fine-rule: #d2cabc;
     --nav-rule: #aaa296;
+    --type-body: 1.125rem;
+    --type-supporting: 1rem;
+    --type-label: .8125rem;
+    --type-caption: .75rem;
 }
 
 @media screen and (prefers-color-scheme: dark) {
@@ -82,6 +86,11 @@ a {
         text-rendering: optimizeLegibility;
     }
 
+    body {
+        font-size: var(--type-body);
+        line-height: 1.6;
+    }
+
     .sheet {
         container-type: inline-size;
         width: min(1420px, 100% - 24px);
@@ -140,7 +149,7 @@ a {
     .identity p {
         margin-top: 11px;
         color: var(--secondary, #505a55);
-        font-size: .625rem;
+        font-size: var(--type-label);
         line-height: 1.4;
         letter-spacing: .08em;
         text-transform: uppercase;
@@ -153,7 +162,7 @@ a {
         justify-content: flex-end;
         gap: 14px;
         color: var(--rust);
-        font: 700 .625rem var(--mono);
+        font: 700 var(--type-label)/1.4 var(--mono);
         letter-spacing: .08em;
         text-transform: uppercase;
     }
@@ -175,7 +184,7 @@ a {
         background: transparent;
         color: var(--inactive);
         cursor: pointer;
-        font: 800 .5625rem/1 var(--mono);
+        font: 800 var(--type-caption)/1.2 var(--mono);
         letter-spacing: .13em;
         overflow-wrap: anywhere;
         text-align: center;
@@ -221,7 +230,7 @@ a {
         justify-self: end;
         max-width: 26ch;
         color: var(--muted);
-        font: 700 .5625rem/1.5 var(--mono);
+        font: 700 var(--type-label)/1.5 var(--mono);
         letter-spacing: .06em;
         text-align: right;
         text-transform: uppercase;
@@ -250,7 +259,7 @@ a {
     #intro {
         max-width: 32ch;
         margin-bottom: 26px;
-        font-size: clamp(1.3125rem, 2.6cqw, 2.25rem);
+        font-size: clamp(1.5rem, 2.6cqw, 2.25rem);
         font-weight: 700;
         line-height: 1.15;
         letter-spacing: -.025em;
@@ -260,7 +269,7 @@ a {
     .profile-layout h3 {
         margin-bottom: 12px;
         color: var(--teal);
-        font: 800 .5625rem/1.2 var(--mono);
+        font: 800 var(--type-label)/1.2 var(--mono);
         letter-spacing: .13em;
         text-transform: uppercase;
     }
@@ -279,21 +288,21 @@ a {
     }
 
     h4 {
-        font-size: .75rem;
+        font-size: var(--type-supporting);
         text-transform: uppercase;
     }
 
     .dates {
         color: var(--rust);
-        font: 700 .5625rem/1 var(--mono);
+        font: 700 var(--type-label)/1.2 var(--mono);
         font-variant-numeric: tabular-nums;
     }
 
     .org p {
         margin-top: 6px;
         color: var(--secondary, #515a55);
-        font-size: .65625rem;
-        line-height: 1.5;
+        font-size: var(--type-body);
+        line-height: 1.55;
         text-wrap: pretty;
     }
 
@@ -304,26 +313,27 @@ a {
     .education p {
         padding: 8px 0;
         border-top: 1px solid var(--fine-rule);
-        font-size: .625rem;
-        line-height: 1.4;
+        font-size: var(--type-body);
+        line-height: 1.5;
     }
 
     .education span {
         margin-top: 3px;
         color: var(--muted);
+        font-size: var(--type-supporting);
     }
 
     .interests ul {
         padding-left: 16px;
         color: var(--secondary, #4d5651);
-        font-size: .625rem;
-        line-height: 1.55;
+        font-size: var(--type-body);
+        line-height: 1.6;
     }
 
     .interests p {
         margin-top: 10px;
-        font-size: .6875rem;
-        line-height: 1.45;
+        font-size: var(--type-body);
+        line-height: 1.55;
     }
 
     .expertise {
@@ -337,15 +347,15 @@ a {
     }
 
     dt {
-        font: 800 .5625rem/1.2 var(--mono);
+        font: 800 var(--type-label)/1.3 var(--mono);
         text-transform: uppercase;
     }
 
     dd {
         margin-top: 4px;
         color: var(--secondary, #5a625d);
-        font-size: .59375rem;
-        line-height: 1.45;
+        font-size: var(--type-supporting);
+        line-height: 1.5;
     }
 
     /* Projects and roles */
@@ -385,8 +395,8 @@ a {
         max-width: 44ch;
         margin-top: 11px;
         color: var(--secondary, #505853);
-        font-size: .6875rem;
-        line-height: 1.5;
+        font-size: var(--type-body);
+        line-height: 1.6;
         text-wrap: pretty;
     }
 
@@ -397,7 +407,7 @@ a {
 
     .job {
         display: grid;
-        grid-template-columns: 64px minmax(0, 1fr);
+        grid-template-columns: 84px minmax(0, 1fr);
         gap: 18px;
         padding: 17px 18px;
     }
@@ -416,14 +426,14 @@ a {
     }
 
     .job-meta strong {
-        font: 800 .625rem/1.2 var(--mono);
+        font: 800 var(--type-label)/1.3 var(--mono);
         text-transform: uppercase;
     }
 
     .job h3 {
         font-weight: 800;
-        font-size: 1.0625rem;
-        line-height: 1.05;
+        font-size: 1.25rem;
+        line-height: 1.1;
         letter-spacing: -.035em;
         text-transform: uppercase;
     }
@@ -431,7 +441,7 @@ a {
     .team {
         margin-top: 5px;
         color: var(--teal);
-        font: 700 .53125rem/1.3 var(--mono);
+        font: 700 var(--type-label)/1.4 var(--mono);
         letter-spacing: .05em;
         text-transform: uppercase;
         text-wrap: pretty;
@@ -441,8 +451,8 @@ a {
         margin-top: 9px;
         padding-left: 18px;
         color: var(--secondary, #505853);
-        font-size: .625rem;
-        line-height: 1.5;
+        font-size: var(--type-body);
+        line-height: 1.6;
     }
 
     footer {
@@ -450,13 +460,13 @@ a {
         padding: 14px 0 22px;
         border-top: 4px solid var(--orange);
         color: var(--muted);
-        font: 700 .5rem/1.4 var(--mono);
+        font: 700 var(--type-caption)/1.5 var(--mono);
         letter-spacing: .08em;
         text-transform: uppercase;
     }
 
     /* Mark the visible start of long destinations, not their full perimeter. */
-    :focus {
+    :focus-visible {
         outline: 3px solid var(--ink);
         outline-offset: 4px;
     }
@@ -465,7 +475,7 @@ a {
         scroll-margin-block: 10px;
     }
 
-    .sections > :focus {
+    .sections > :focus-visible {
         outline-offset: -7px;
     }
 
@@ -477,14 +487,14 @@ a {
         outline: none;
     }
 
-    main:focus::before {
+    main:focus-visible::before {
         content: "";
         position: absolute;
         inset: 3px 0 auto;
         border-top: 3px solid var(--ink);
     }
 
-    .view:focus h2 {
+    .view:focus-visible h2 {
         outline: 3px solid var(--ink);
         outline-offset: 5px;
     }
@@ -495,7 +505,7 @@ a {
         }
 
         .job {
-            grid-template-columns: 64px minmax(0, 1fr);
+            grid-template-columns: 84px minmax(0, 1fr);
         }
     }
 }
@@ -541,7 +551,7 @@ a {
     }
 
     .job {
-        grid-template-columns: max(42px, 2.25rem) minmax(0, 1fr);
+        grid-template-columns: 84px minmax(0, 1fr);
         gap: 12px;
     }
 
@@ -561,7 +571,7 @@ a {
 
     .sections > * {
         min-height: 44px;
-        font-size: .5rem;
+        font-size: var(--type-caption);
         letter-spacing: .08em;
         padding-inline: 4px;
     }
@@ -576,11 +586,11 @@ a {
         forced-color-adjust: none;
     }
 
-    :focus, .view:focus h2 {
+    :focus-visible, .view:focus-visible h2 {
         outline-color: Highlight;
     }
 
-    main:focus::before {
+    main:focus-visible::before {
         border-color: Highlight;
     }
 }
